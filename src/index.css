@@ -1,0 +1,26 @@
+body {
+    background-color: #F0FAF8;
+    color: #333;
+}
+
+.page-link {
+    color: #1B6B6B;
+    border-color: #5BB8A8;
+}
+
+.page-link:hover {
+    color: white;
+    background-color: #2E9E8F;
+    border-color: #2E9E8F;
+}
+
+.page-item.active .page-link {
+    background-color: #1B6B6B;
+    border-color: #1B6B6B;
+    color: white;
+}
+
+.page-item.disabled .page-link {
+    color: #5BB8A8;
+    border-color: #5BB8A8;
+}
